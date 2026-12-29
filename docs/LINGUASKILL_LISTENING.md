@@ -10,7 +10,8 @@ All Linguaskill listening sets live here: questions, answers, evidence and audio
 | Set | Questions | Scored items | Status |
 | --- | --- | --- | --- |
 | [Set 1](#set-1) | 4 recordings | 12 (1 + 1 + 5 + 5) | Complete |
-| [Set 2](#set-2) | 4 recordings, 3 pictures | 12 (1 + 1 + 5 + 5) | Q3.2 and Q4.1 answers to confirm |
+| [Set 2](#set-2) | 4 recordings, 3 pictures | 12 (1 + 1 + 5 + 5) | Complete |
+| [Set 3](#set-3) | 4 recordings | 12 (1 + 1 + 5 + 5) | Q4(c) not supported by the audio |
 
 ---
 
@@ -220,7 +221,7 @@ What is Daniel's opinion about honesty in a friendship?
 
 **Evidence (1:11):** "Eventually, you may have to decide between keeping the peace or being honest in the way the friendship deserves, and that can be risky."
 
-> **To confirm:** the supplied answer is D, but the audio seems to fit C better. Daniel says "It's often better to think about their feelings first" when a friend asks about a new coat.
+> **Note:** D is the answer given by the source, confirmed by the owner. On listening, the audio seems to fit C better. Daniel says "It's often better to think about their feelings first" when a friend asks about a new coat.
 
 #### Q3.3
 
@@ -279,7 +280,7 @@ After leaving school, how did Langley become interested in science fiction, acco
 
 **Evidence (0:22):** "His life changed direction when he came across a copy of Fantastic Worlds, a popular magazine in the United States at the time. Someone had left it in the lounge of a Toronto hotel where he happened to be staying."
 
-> **To confirm:** the supplied answer is A, but the audio points to B. Langley found the magazine by chance; studying US culture is never mentioned.
+> **Note:** A is the answer given by the source, confirmed by the owner. On listening, the audio points to B. Langley found the magazine by chance; studying US culture is never mentioned.
 
 #### Q4.2
 
@@ -338,3 +339,138 @@ According to the speaker, why did The Night of the Vines become popular when it 
 | Q1 | Q2 | Q3.1 | Q3.2 | Q3.3 | Q3.4 | Q3.5 | Q4.1 | Q4.2 | Q4.3 | Q4.4 | Q4.5 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Figure 1 | B | A | D | D | D | A | A | A | D | B | C |
+
+---
+
+## Set 3
+
+| Q | Task type | Items | Length | Audio |
+| --- | --- | --- | --- | --- |
+| Q1 | `listening_mc_single` | 1 | 0:54 | [q1.mp3](../storage/app/public/audio/linguaskill/listening/set-3/q1.mp3) |
+| Q2 | `listening_mc_single` | 1 | 0:45 | [q2.mp3](../storage/app/public/audio/linguaskill/listening/set-3/q2.mp3) |
+| Q3 | `extended_listening` | 5 | 3:12 | [q3.mp3](../storage/app/public/audio/linguaskill/listening/set-3/q3.mp3) |
+| Q4 | `note_completion` | 5 | 2:54 | [q4.mp3](../storage/app/public/audio/linguaskill/listening/set-3/q4.mp3) |
+
+### Q1
+
+**Audio:** [q1.mp3](../storage/app/public/audio/linguaskill/listening/set-3/q1.mp3)
+**Instruction:** Click to listen. Then, answer the question.
+
+How does the man feel about his current job?
+
+- A. He's only staying in the position until he lands a major acting role.
+- B. At times, he struggles to cope with the pressure.
+- C. The importance of his role is what drives him.
+
+**Answer:** C
+
+**Evidence (0:34):** "Honestly, the whole production would fall apart without people like me, and that thought keeps me motivated."
+
+### Q2
+
+**Audio:** [q2.mp3](../storage/app/public/audio/linguaskill/listening/set-3/q2.mp3)
+**Instruction:** Click to listen. Then, answer the question.
+
+A woman is describing to her friend a long walk she's planning to take. Why has she decided to do the walk alone?
+
+- A. No one was free to accompany her.
+- B. She wants some personal time to reflect.
+- C. The path might be too challenging for other people.
+
+**Answer:** B
+
+**Evidence (0:23):** "It feels like the perfect chance to step back and think seriously about my future, to finally decide which career direction to take."
+
+### Q3
+
+**Audio:** [q3.mp3](../storage/app/public/audio/linguaskill/listening/set-3/q3.mp3)
+**Instruction:** Click to listen. Then, answer the questions.
+
+#### Q3.1
+
+What observation does Daniel make about the giant Pacific octopus's appearance?
+
+- A. It can help estimate how old the animal is.
+- B. It explains why he's so fascinated by the creature.
+- C. It might lead people to form the wrong impression of the animal.
+
+**Answer:** C
+
+**Evidence (0:16):** "With its eight flexible arms and soft rounded body, it might not seem especially clever at first glance."
+
+#### Q3.2
+
+Which method does Daniel believe is the most effective for octopuses to defend themselves?
+
+- A. They can stretch and alter the shape of their bodies.
+- B. They can stick shells to themselves for protection.
+- C. They can blend into their surroundings by changing skin colour.
+
+**Answer:** C
+
+**Evidence (0:48):** "One of their best tricks is camouflage, the ability to change their skin colour and texture so that they blend seamlessly with their surroundings."
+
+#### Q3.3
+
+What does Daniel mention that a giant Pacific octopus in a Danish marine park once did?
+
+- A. It frightened the people watching.
+- B. It started using objects as tools.
+- C. It caused a power outage by spraying water at the lights.
+
+**Answer:** C
+
+**Evidence (1:45):** "Later, it figured out that by aiming at the overhead lights, it could trigger a power outage."
+
+#### Q3.4
+
+Daniel points out that octopuses in aquariums often face difficulties when they are
+
+- A. placed in tanks alone.
+- B. kept in spaces that are too cramped.
+- C. not provided with the right variety of food.
+
+**Answer:** B
+
+**Evidence (2:08):** "They require plenty of space to move, but in glass enclosures, their soft bodies can be injured if they bump into the walls."
+
+> **Note:** the source did not reveal this answer. B was worked out from the recording.
+
+#### Q3.5
+
+What does Daniel say about recent scientific studies?
+
+- A. They've made octopuses more popular overall.
+- B. They highlight how much remains unknown about the species.
+- C. They back up his views about the intelligence of octopuses with solid evidence.
+
+**Answer:** C
+
+**Evidence (2:37):** "Recent scientific studies have reinforced what many researchers already suspected … These findings highlight their intelligence and emotional depth."
+
+### Q4
+
+**Audio:** [q4.mp3](../storage/app/public/audio/linguaskill/listening/set-3/q4.mp3)
+**Instruction:** Click to listen. Then, complete the gaps with three words or less.
+
+- (a) The presenter mentions that manufacturers went through a significant disruption to their **[a]** because of a shipping crisis in September 2023.
+- (b) According to the presenter, cargo ships rely on a highly polluting fuel known as residual oil, which is created during the **[b]** process.
+- (c) The presenter points out that **[c]** is a type of pollution caused by cargo vessels that is often ignored.
+- (d) The presenter argues that the World Maritime Council's strategies to reduce shipping emissions are based on **[d]** that are too weak.
+- (e) Finally, the presenter notes that wind-powered cargo ships wouldn't be able to deal with the same **[e]** as today's cargo fleets.
+
+| Gap | Answer | Time | Evidence |
+| --- | --- | --- | --- |
+| a | international trade | 0:26 | "As international trade ground to a halt, it suddenly became clear how almost everything we use at home has, at some point, journeyed across the sea." |
+| b | gasoline refining | 0:59 | "Residual oil is produced from the heavy remains left after refining gasoline." |
+| c | underwater noise | 1:35 | "Ships frequently discharged trash, plastic waste and contaminated water into the oceans." |
+| d | targets / goals | 2:01 | "However, many experts, including myself, believe these goals are far too modest compared to the ambitious targets proposed by environmental organizations." |
+| e | volume of trade | 2:33 | "However, considering the enormous volume of global trade, relying solely on sailing ships isn't practical, even with the potential fuel savings." |
+
+> **Note:** "underwater noise" (c) is the answer given by the source, but the recording never mentions noise.
+
+### Set 3 answer key
+
+| Q1 | Q2 | Q3.1 | Q3.2 | Q3.3 | Q3.4 | Q3.5 | Q4(a) | Q4(b) | Q4(c) | Q4(d) | Q4(e) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| C | B | C | C | C | B | C | international trade | gasoline refining | underwater noise | targets / goals | volume of trade |
