@@ -9,7 +9,7 @@ All Linguaskill listening sets live here: questions, answers, evidence and audio
 
 | Set | Questions | Scored items | Status |
 | --- | --- | --- | --- |
-| [Set 1](#set-1) | 4 recordings | 12 (1 + 1 + 5 + 5) | Q4 needs one sentence confirmed |
+| [Set 1](#set-1) | 4 recordings | 12 (1 + 1 + 5 + 5) | Complete |
 
 ---
 
@@ -127,25 +127,22 @@ What advice does Laura have for people who want to try architectural photography
 **Audio:** [q4.mp3](../storage/app/public/audio/linguaskill/listening/set-1/q4.mp3)
 **Instruction:** Click to listen. Then, complete the gaps with three words or less.
 
-> **To confirm:** the source gave five answers but only four sentences. The sentence for gap 2 (`flexible`) is missing.
-> The ending of gap 1, "as this helps to lower future expenses", matches what the audio says about flexible spaces, not passenger flow, so the sentences for gaps 1 and 2 were probably merged when copied. Check both against the original.
-
-1. The presenter mentions that he is especially impressed by the efficient **[gap 1]**, as this helps to lower future expenses.
-2. *Sentence missing from the source.* **[gap 2]**
-3. The presenter points out that it was new **[gap 3]** that first created the need to redesign Northgate Regional Airport.
-4. At Northgate Regional Airport, the mezzanine windows enable travellers to keep a sense of **[gap 4]**.
-5. Including **[gap 5]** shows the intention of providing passengers at Northgate Regional Airport with a sense of luxury.
+- (a) The presenter mentions that he is especially impressed by the efficient **[a]** of passengers at Riverside International Airport.
+- (b) Modern airport layouts usually feature spaces that are **[b]**, as this helps to lower future expenses.
+- (c) The presenter points out that it was new **[c]** that first created the need to redesign Northgate Regional Airport.
+- (d) At Northgate Regional Airport, the mezzanine windows enable travellers to keep a sense of **[d]**.
+- (e) Including **[e]** shows the intention of providing passengers at Northgate Regional Airport with a sense of luxury.
 
 | Gap | Answer | Time | Evidence |
 | --- | --- | --- | --- |
-| 1 | flow | 0:28 | "That's what really impressed me about this design, the effective focus on passenger flow" |
-| 2 | flexible | 1:00 | "Instead, spaces are designed to be flexible, ready to transform at a moment's notice." |
-| 3 | regulations | 1:17 | "a major redesign was carried out primarily to comply with newly introduced regulations" |
-| 4 | direction | 1:58 | "closer to the windows so they could see outside, helping them orient themselves more intuitively" |
-| 5 | carpets | 2:18 | "Carpets were also included to give the terminal an elegant, luxurious feel." |
+| a | flow | 0:28 | "That's what really impressed me about this design, the effective focus on passenger flow" |
+| b | flexible | 1:00 | "Instead, spaces are designed to be flexible, ready to transform at a moment's notice." |
+| c | regulations | 1:17 | "a major redesign was carried out primarily to comply with newly introduced regulations" |
+| d | direction | 1:58 | "closer to the windows so they could see outside, helping them orient themselves more intuitively" |
+| e | carpets | 2:18 | "Carpets were also included to give the terminal an elegant, luxurious feel." |
 
 ### Set 1 answer key
 
-| Q1 | Q2 | Q3.1 | Q3.2 | Q3.3 | Q3.4 | Q3.5 | Q4.1 | Q4.2 | Q4.3 | Q4.4 | Q4.5 |
+| Q1 | Q2 | Q3.1 | Q3.2 | Q3.3 | Q3.4 | Q3.5 | Q4(a) | Q4(b) | Q4(c) | Q4(d) | Q4(e) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | C | A | B | C | A | C | A | flow | flexible | regulations | direction | carpets |
