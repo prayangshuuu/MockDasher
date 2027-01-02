@@ -13,6 +13,7 @@ All Linguaskill listening sets live here: questions, answers, evidence and audio
 | [Set 2](#set-2) | 4 recordings, 3 pictures | 12 (1 + 1 + 5 + 5) | Complete |
 | [Set 3](#set-3) | 4 recordings | 12 (1 + 1 + 5 + 5) | Q4(c) not supported by the audio |
 | [Set 4](#set-4) | 4 recordings | 12 (1 + 1 + 5 + 5) | Complete |
+| [Set 5](#set-5) | 4 recordings | 6 (1 + 1 + 2 + 2) | Q2 answer not supported by the audio |
 
 ---
 
@@ -652,3 +653,110 @@ How has Emily benefited from doing several part-time jobs in the past?
 | Q1 | Q2 | Q3.1 | Q3.2 | Q3.3 | Q3.4 | Q3.5 | Q4.1 | Q4.2 | Q4.3 | Q4.4 | Q4.5 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | A | B | B | C | A | B | A | B | A | C | A | B |
+
+---
+
+## Set 5
+
+| Q | Task type | Items | Length | Audio |
+| --- | --- | --- | --- | --- |
+| Q1 | `listening_mc_single` | 1 | 0:51 | [q1.mp3](../storage/app/public/audio/linguaskill/listening/set-5/q1.mp3) |
+| Q2 | `listening_mc_single` | 1 | 0:56 | [q2.mp3](../storage/app/public/audio/linguaskill/listening/set-5/q2.mp3) |
+| Q3 | `extended_listening` | 2 | 1:53 | [q3.mp3](../storage/app/public/audio/linguaskill/listening/set-5/q3.mp3) |
+| Q4 | `extended_listening` | 2 | 2:12 | [q4.mp3](../storage/app/public/audio/linguaskill/listening/set-5/q4.mp3) |
+
+### Q1
+
+**Audio:** [q1.mp3](../storage/app/public/audio/linguaskill/listening/set-5/q1.mp3)
+**Instruction:** Click to listen. Then, answer the question.
+
+What problem did Leo experience during the trip?
+
+- A. He got separated from the rest of his group.
+- B. He misplaced the notes he had taken.
+- C. He had trouble understanding the guide.
+
+**Answer:** B
+
+**Evidence (0:34):** "Unfortunately, I must have left the notes I'd taken for the report somewhere, probably in the café downstairs."
+
+### Q2
+
+**Audio:** [q2.mp3](../storage/app/public/audio/linguaskill/listening/set-5/q2.mp3)
+**Instruction:** Click to listen. Then, answer the question.
+
+Two friends are discussing travel books. What type of travel books do they both enjoy?
+
+- A. books that focus on human relationships
+- B. books written in a humorous tone
+- C. books that give detailed descriptions of places
+
+**Answer:** C
+
+**Evidence (0:37):** "I'd rather read about their interactions with locals and cultures." "Exactly! That's what makes this book so refreshing. She highlights the stories of the people she meets instead of herself."
+
+> **Note:** C is the answer given by the source. On listening, the audio points to A. Both friends like books about the people the author meets; detailed descriptions of places are never mentioned.
+
+### Q3
+
+**Audio:** [q3.mp3](../storage/app/public/audio/linguaskill/listening/set-5/q3.mp3)
+**Instruction:** Click to listen. Then, answer the questions.
+
+#### Q3.1
+
+The woman mentions a sci-fi novel titled 'The Elder's Voyage' in order to
+
+- A. illustrate a method for building a believable story world.
+- B. emphasize how vital it is to understand advanced technology.
+- C. show how an author can make readers accept an unlikely idea.
+
+**Answer:** C
+
+**Evidence (0:31):** "But the way the book explains the science makes it believable … And because she lays all that groundwork, you just accept it."
+
+#### Q3.2
+
+Which element of character writing do they have differing opinions about?
+
+- A. Giving animal characters human personalities works effectively in children's books.
+- B. Endowing characters with extraordinary powers reflects weak storytelling.
+- C. Creating fictional languages for characters is something writers should avoid.
+
+**Answer:** B
+
+**Evidence (1:25):** "What feels like a shortcut to me, though, is when the main character suddenly has special abilities … It's lazy writing or something beginners tend to do." "But come on, people love superheroes."
+
+### Q4
+
+**Audio:** [q4.mp3](../storage/app/public/audio/linguaskill/listening/set-5/q4.mp3)
+**Instruction:** Click to listen. Then, answer the questions.
+
+#### Q4.1
+
+What reason does the man give for why translators often remain unnoticed?
+
+- A. If their translation is seamless, it shouldn't draw attention to itself.
+- B. Their contribution carries less weight than the author's original work.
+- C. Publishers and reviewers rarely see value in acknowledging them.
+
+**Answer:** A
+
+**Evidence (0:46):** "Well, it's a bit like being a make-up artist for a film. If you notice the work, then something's probably gone wrong."
+
+#### Q4.2
+
+Why does the woman bring up poetry in their discussion?
+
+- A. To show how translation is an art focused on language and expression.
+- B. To compare the challenges of translating different types of writing.
+- C. To argue that machines will never truly be capable of literary translation.
+
+**Answer:** A
+
+**Evidence (1:44):** "It's closer to shaping a poem, really … I mean, that it's all about language, rhythm, tone, emotion, rather than inventing a plot like the novelist does."
+
+### Set 5 answer key
+
+| Q1 | Q2 | Q3.1 | Q3.2 | Q4.1 | Q4.2 |
+| --- | --- | --- | --- | --- | --- |
+| B | C | C | B | A | A |
