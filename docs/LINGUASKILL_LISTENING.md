@@ -12,6 +12,7 @@ All Linguaskill listening sets live here: questions, answers, evidence and audio
 | [Set 1](#set-1) | 4 recordings | 12 (1 + 1 + 5 + 5) | Complete |
 | [Set 2](#set-2) | 4 recordings, 3 pictures | 12 (1 + 1 + 5 + 5) | Complete |
 | [Set 3](#set-3) | 4 recordings | 12 (1 + 1 + 5 + 5) | Q4(c) not supported by the audio |
+| [Set 4](#set-4) | 4 recordings | 12 (1 + 1 + 5 + 5) | Complete |
 
 ---
 
@@ -474,3 +475,180 @@ What does Daniel say about recent scientific studies?
 | Q1 | Q2 | Q3.1 | Q3.2 | Q3.3 | Q3.4 | Q3.5 | Q4(a) | Q4(b) | Q4(c) | Q4(d) | Q4(e) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | C | B | C | C | C | B | C | international trade | gasoline refining | underwater noise | targets / goals | volume of trade |
+
+---
+
+## Set 4
+
+| Q | Task type | Items | Length | Audio |
+| --- | --- | --- | --- | --- |
+| Q1 | `listening_mc_single` | 1 | 0:50 | [q1.mp3](../storage/app/public/audio/linguaskill/listening/set-4/q1.mp3) |
+| Q2 | `listening_mc_single` | 1 | 0:44 | [q2.mp3](../storage/app/public/audio/linguaskill/listening/set-4/q2.mp3) |
+| Q3 | `extended_listening` | 5 | 3:07 | [q3.mp3](../storage/app/public/audio/linguaskill/listening/set-4/q3.mp3) |
+| Q4 | `extended_listening` | 5 | 2:42 | [q4.mp3](../storage/app/public/audio/linguaskill/listening/set-4/q4.mp3) |
+
+### Q1
+
+**Audio:** [q1.mp3](../storage/app/public/audio/linguaskill/listening/set-4/q1.mp3)
+**Instruction:** Click to listen. Then, answer the question.
+
+You overhear a man talking to his friend about being chosen as the editor of a college magazine. What emotion does he express about this news?
+
+- A. He feels proud.
+- B. He feels anxious.
+- C. He feels surprised.
+
+**Answer:** A
+
+**Evidence (0:15):** "Even so, it's a major responsibility, and I feel genuinely proud to have been selected."
+
+### Q2
+
+**Audio:** [q2.mp3](../storage/app/public/audio/linguaskill/listening/set-4/q2.mp3)
+**Instruction:** Click to listen. Then, answer the question.
+
+While chatting with a friend, a woman talks about how she began her career as a gemstone broker. Which obstacle does she mention having to deal with in the early stages?
+
+- A. She lacked enough knowledge about the industry.
+- B. She didn't have the personal background usually expected.
+- C. She was short of the funds needed to get started in the business.
+
+**Answer:** B
+
+**Evidence (0:29):** "Whenever they asked whether I had relatives in the business and I said no, the conversation was basically over."
+
+### Q3
+
+**Audio:** [q3.mp3](../storage/app/public/audio/linguaskill/listening/set-4/q3.mp3)
+**Instruction:** Click to listen. Then, answer the questions.
+
+#### Q3.1
+
+Why did Maya create her first full-length documentary?
+
+- A. To enter a regional competition
+- B. To complete a college course project
+- C. To gain experience working with professional actors
+
+**Answer:** B
+
+**Evidence (0:22):** "During my second year at college, I produced my first full-length documentary as part of my media studies course."
+
+#### Q3.2
+
+What does Maya mention about her recent documentary, Winds of Change?
+
+- A. She based it on the story of a famous journalist.
+- B. She travelled abroad to film it.
+- C. She worked with a dialect coach during production.
+
+**Answer:** C
+
+**Evidence (1:09):** "So we worked with Spanish-speaking actors here in Toronto and brought in a dialect coach to help them perfect the local accent."
+
+#### Q3.3
+
+What aspect of her work does Maya enjoy the most?
+
+- A. Collaborating with a team of different professionals
+- B. Meeting famous people
+- C. Having different tasks every day
+
+**Answer:** A
+
+**Evidence (1:44):** "What I love most is the teamwork, the sense that we're all building something meaningful together."
+
+#### Q3.4
+
+What is Maya's opinion about digital technology in documentary filmmaking?
+
+- A. It has improved visual quality dramatically.
+- B. It offers both advantages and challenges.
+- C. It encourages audiences to watch more documentaries.
+
+**Answer:** B
+
+**Evidence (2:04):** "They've made it far more affordable and accessible to distribute documentaries to audiences worldwide … However, the downside is that editing never really feels finished."
+
+#### Q3.5
+
+What is Maya's view on the illegal streaming and copying of films?
+
+- A. She understands why people do it.
+- B. She feels lucky that it hasn't affected her work.
+- C. She believes online piracy is getting worse because of technology.
+
+**Answer:** A
+
+**Evidence (2:38):** "Well, I get it. Cinema tickets can be pricey, and people often have to wait a long time before documentaries are legally available to stream at home."
+
+### Q4
+
+**Audio:** [q4.mp3](../storage/app/public/audio/linguaskill/listening/set-4/q4.mp3)
+**Instruction:** Click to listen. Then, answer the questions.
+
+#### Q4.1
+
+What was Emily's main motivation for starting her job at the bakery?
+
+- A. She wanted to work alongside a friend.
+- B. She needed extra money to cover her living expenses.
+- C. She was looking for a break from her academic routine.
+
+**Answer:** B
+
+**Evidence (0:29):** "As long as I can still cover my accommodation costs, which was the main reason I started working, everything's fine."
+
+#### Q4.2
+
+Why does Emily encourage other students to get part-time jobs?
+
+- A. Because it helps them get used to working full-time later on.
+- B. Because it teaches them how to organize their schedules effectively.
+- C. Because it gives them the chance to try different kinds of work.
+
+**Answer:** A
+
+**Evidence (0:48):** "Doing just a couple of shifts after class or at the weekend is a great way to get used to working life."
+
+#### Q4.3
+
+What is one reason Emily enjoys her bakery shifts?
+
+- A. She finishes each day feeling cheerful.
+- B. She gets the opportunity to interact with people.
+- C. The working hours fit well with her daily routine.
+
+**Answer:** C
+
+**Evidence (1:23):** "Anyway, working in the evenings fits my routine well."
+
+#### Q4.4
+
+In Emily's opinion, what do employers care about the most when looking at job applications?
+
+- A. High academic results.
+- B. Previous work experience.
+- C. Having a variety of hobbies and interests.
+
+**Answer:** A
+
+**Evidence (1:50):** "Of course, most companies still pay close attention to academic performance."
+
+#### Q4.5
+
+How has Emily benefited from doing several part-time jobs in the past?
+
+- A. She's become more confident when speaking on the phone.
+- B. She's gained useful experience for future job interviews.
+- C. She's learned how to adapt to working with different groups of people.
+
+**Answer:** B
+
+**Evidence (2:31):** "So, when I apply for a full-time position after graduation, I'll have a pretty good idea of the kinds of questions interviewers are likely to ask."
+
+### Set 4 answer key
+
+| Q1 | Q2 | Q3.1 | Q3.2 | Q3.3 | Q3.4 | Q3.5 | Q4.1 | Q4.2 | Q4.3 | Q4.4 | Q4.5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| A | B | B | C | A | B | A | B | A | C | A | B |
